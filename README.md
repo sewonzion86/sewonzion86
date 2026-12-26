@@ -6,12 +6,13 @@ I am a third-year aeronautical engineering student in Coimbatore, India. I work 
 
 <p align="center">
 <!-- wing -->
-<a href="https://github.com/sewonzion86/sewonzion86/issues/new?template=wing.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="images/wing-dark.svg"><img src="images/wing-light.svg" alt="Ask my wing solver. The last wing was NACA 2412 at 4°, with a lift coefficient of 0.74. Try your own wing." width="400"></picture></a>
+<a href="https://github.com/sewonzion86/sewonzion86/issues/new?template=wing.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="images/wing-dark.svg"><img src="images/wing-light.svg" alt="Ask my wing solver. The last wing was NACA 4415 at 6°, with a lift coefficient of 1.27. Try your own wing." width="400"></picture></a>
 <!-- /wing -->
 <a href="https://sewonzion86.github.io/#cad"><picture><source media="(prefers-color-scheme: dark)" srcset="images/impeller-dark.svg"><img src="images/impeller-light.svg" alt="The impeller of my centrifugal pump, turning. It has seven blades and is 180 mm across. Take the whole pump apart." width="400"></picture></a>
 </p>
 
 <!-- latest -->
+Latest wings: [NACA 4415 at 6°](https://github.com/sewonzion86/sewonzion86/issues/1) for [sewonzion86](https://github.com/sewonzion86)
 <!-- /latest -->
 
 <details>
