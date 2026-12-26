@@ -2,6 +2,12 @@
 
 Third-year aeronautical engineering student in Coimbatore, India. I work on rocket propulsion, compressors and flight control. Before I believe a result, I check it a second way: by hand, against a published case, or with a model written from scratch.
 
+<a href="https://sewonzion86.github.io"><img src="https://raw.githubusercontent.com/sewonzion86/sewonzion86.github.io/main/images/share.jpg" alt="Land on Titan: a page where you can play with my projects" width="100%"></a>
+
+### [Play with my projects in the browser](https://sewonzion86.github.io)
+
+Land on Titan and get on the [score board](https://github.com/sewonzion86/sewonzion86.github.io#titan-score-board), draw in a supersonic wind tunnel, or take a pump apart. The page also shows [what I am working on](https://sewonzion86.github.io/#progress) right now.
+
 <table>
 <tr>
 <td width="50%" valign="top">
