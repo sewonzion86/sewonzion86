@@ -33,6 +33,4 @@ Rebuilds a published inlet from its shock waves and shows when it stops working.
 
 **Tools:** SolidWorks · ANSYS Fluent · OpenFOAM · CalculiX · MATLAB and Simulink · Python · C++ · Arduino
 
-**Theses and data on Zenodo:** [turbopumps for liquid hydrogen and oxygen](https://doi.org/10.5281/zenodo.25300998) · [cavitation in liquid methane](https://doi.org/10.5281/zenodo.25301037) · [OpenFOAM cases and cavitation library](https://doi.org/10.5281/zenodo.25316542)
-
-**Contact:** [sewonzion86@gmail.com](mailto:sewonzion86@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sewon-zion-2a2751406) · [ORCID](https://orcid.org/0009-0004-1728-158X)
+**Contact:** [sewonzion86@gmail.com](mailto:sewonzion86@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sewon-zion-2a2751406)
