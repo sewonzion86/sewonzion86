@@ -41,13 +41,13 @@ A model rocket that steers by swivelling its motor. Checked against the rocket e
 </tr>
 </table>
 
-**All 21 projects on one page:** [aerospace-portfolio](https://github.com/sewonzion86/aerospace-portfolio)
+**All 20 projects on one page:** [aerospace-portfolio](https://github.com/sewonzion86/aerospace-portfolio)
 
 **Aerodynamics:** [S-shaped inlet](https://github.com/sewonzion86/s-duct-inlet) · [Formula 1 front wing](https://github.com/sewonzion86/f1-front-wing) · [complete Formula 1 car](https://github.com/sewonzion86/f1-full-car) · [airfoil panel method](https://github.com/sewonzion86/airfoil-panel-method) · [Mach 2 research aircraft](https://github.com/sewonzion86/mach2-research-aircraft)
 
 **Control:** [fault-tolerant attitude control](https://github.com/sewonzion86/fault-tolerant-attitude-control) · [attitude lab](https://github.com/sewonzion86/spacecraft-attitude-lab) · [AeroTrim pod](https://github.com/sewonzion86/aerotrim-pod)
 
-**More:** [bell nozzle](https://github.com/sewonzion86/bell-nozzle) · [motorcycle frame](https://github.com/sewonzion86/motorcycle-frame) · [cold-gas thruster testbed](https://github.com/sewonzion86/cold-gas-thruster-testbed) · [propulsion calculators](https://github.com/sewonzion86/propulsion-calculators) · [CAD models](https://github.com/sewonzion86/cad-models) · [candle experiment](https://github.com/sewonzion86/candle-flame-experiment) · [when signal detectors fail](https://github.com/sewonzion86/ml-signal-studies)
+**More:** [bell nozzle](https://github.com/sewonzion86/bell-nozzle) · [motorcycle frame](https://github.com/sewonzion86/motorcycle-frame) · [cold-gas thruster testbed](https://github.com/sewonzion86/cold-gas-thruster-testbed) · [propulsion calculators](https://github.com/sewonzion86/propulsion-calculators) · [CAD models](https://github.com/sewonzion86/cad-models) · [candle experiment](https://github.com/sewonzion86/candle-flame-experiment)
 
 **Tools:** SolidWorks · CATIA · ANSYS Fluent · OpenFOAM · CalculiX · MATLAB and Simulink · Python · C++ · Arduino
 
