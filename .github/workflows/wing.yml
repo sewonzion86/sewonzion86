@@ -1,0 +1,52 @@
+name: wing solver
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  wing:
+    if: contains(github.event.issue.body, '### Wing number')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          repository: sewonzion86/airfoil-panel-method
+          path: solver
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q numpy scipy
+      - name: Calculate the wing and save it on the page
+        env:
+          VISITOR: ${{ github.event.issue.user.login }}
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          git config user.name "wing solver"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in $(seq 20); do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python tools/wing.py
+            git add README.md data images
+            git diff --cached --quiet && exit 0
+            git commit -q -m "New wing on the page"
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 4 + 1))
+          done
+          exit 1
+      - name: Answer the visitor
+        run: |
+          sed -i "s|PICTURES|https://raw.githubusercontent.com/$GH_REPO/$(git rev-parse HEAD)/images|g" answer.md
+          if [ -s title.txt ]; then gh issue edit "$NUMBER" --title "$(cat title.txt)"; fi
+          gh issue comment "$NUMBER" --body-file answer.md
+          gh issue close "$NUMBER"

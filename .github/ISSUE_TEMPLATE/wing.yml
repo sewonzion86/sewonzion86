@@ -1,0 +1,21 @@
+name: Ask the wing solver
+description: See the air flow around a wing of your choice
+title: Wing
+body:
+  - type: markdown
+    attributes:
+      value: Fill in the two numbers and press "Create". GitHub then runs my solver and answers here in about a minute.
+  - type: input
+    id: wing
+    attributes:
+      label: Wing number
+      description: A NACA number with four digits. The wing 2412 is bent by 2%, bends most at 40% from the front and is 12% thick. Others to try are 0012, 4415, 6409 and 1098.
+      placeholder: "2412"
+    validations:
+      required: true
+  - type: input
+    id: angle
+    attributes:
+      label: Angle to the wind
+      description: In degrees, from -8 to 14.
+      placeholder: "4"

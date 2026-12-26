@@ -1,0 +1,38 @@
+name: count the checks
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/checks.py, .github/workflows/checks.yml]
+permissions:
+  contents: write
+  actions: write
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Ask GitHub and update the page
+        run: |
+          git config user.name "count the checks"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in $(seq 20); do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 tools/checks.py
+            git add README.md images
+            git diff --cached --quiet && exit 0
+            git commit -q -m "New count of the checks"
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 4 + 1))
+          done
+          exit 1
+      - name: Keep the daily timer running
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/checks.yml/enable"
